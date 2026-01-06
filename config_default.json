@@ -1,0 +1,13 @@
+{
+  "length": 60,
+  "delay": 100,
+  "min_words": 0,
+  "save": "",
+  "save_overwrite": false,
+  "dictionary": "",
+  "count": -1,
+  "stats_interval": 1000,
+  "threads": 1,
+  "verbose": false,
+  "quiet": false
+}

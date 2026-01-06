@@ -1,0 +1,12 @@
+{
+  "length": 80,
+  "delay": 50,
+  "min_words": 2,
+  "save": "interesting_strings.txt",
+  "save_overwrite": false,
+  "count": 10000,
+  "stats_interval": 500,
+  "threads": 4,
+  "verbose": false,
+  "quiet": false
+}

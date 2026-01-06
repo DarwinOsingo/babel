@@ -1,0 +1,13 @@
+{
+  "length": 100,
+  "delay": 0,
+  "min_words": 3,
+  "contains": "the",
+  "max_gibberish": 5,
+  "save": "results.txt",
+  "count": 50000,
+  "stats_interval": 1000,
+  "threads": 8,
+  "verbose": true,
+  "quiet": false
+}
